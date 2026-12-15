@@ -1,5 +1,13 @@
 {
   "Clear dates": "Borrar fechas",
+  "Close": "$t(Common:Close)",
   "End Date": "Fecha fin",
-  "Start Date": "Fecha inicio"
+  "Last 7 days": "Últimos 7 días",
+  "Last 30 days": "Últimos 30 días",
+  "Start Date": "Fecha inicio",
+  "Today": "Hoy",
+  "Previous Month": "Mes anterior",
+  "Next Month": "Mes siguiente",
+  "Select Month": "Seleccione el mes",
+  "Select Year": "Seleccione el año"
 }

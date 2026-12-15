@@ -2,5 +2,13 @@
   "Primary": "Primario",
   "Recent": "Reciente",
   "All": "Todos",
+  "Tracked Series": "Series con seguimiento",
+  "Tag Browser": "Navegador de etiquetas",
+  "Add as Layer": "Agregar como capa",
+  "Series Number": "Número de serie",
+  "Series Date": "Fecha de la serie",
+  "Sort and filter series": "Ordenar y filtrar las series",
+  "Thumbnail Double Click": "Doble clic en la miniatura",
+  "The selected display sets could not be added to the viewport.": "Los conjuntos de visualización seleccionados no se pudieron agregar a la vista.",
   "Studies": "Estudios"
 }

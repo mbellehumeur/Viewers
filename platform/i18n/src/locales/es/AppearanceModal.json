@@ -1,0 +1,12 @@
+{
+  "Appearance": "Apariencia",
+  "Theme": "Tema",
+  "Default Theme": "Tonal: azul OHIF",
+  "Custom": "Personalizado",
+  "Custom Theme": "Tema personalizado",
+  "Hide": "Ocultar",
+  "Apply": "Aplicar",
+  "Clear": "Borrar",
+  "No valid theme tokens found": "No se encontraron tokens de tema válidos. Se esperan líneas como --primary: 220 90% 60%",
+  "Paste your custom theme color tokens here": "Pegue aquí los tokens de color de su tema personalizado"
+}

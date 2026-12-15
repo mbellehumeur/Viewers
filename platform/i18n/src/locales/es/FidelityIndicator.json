@@ -1,0 +1,23 @@
+{
+  "LowFidelity": "Fidelidad baja",
+  "TransientLowFidelity": "Fidelidad baja temporal",
+  "FullFidelity": "Fidelidad completa",
+  "AriaTransient": "Fidelidad de la imagen: reducida temporalmente",
+  "AriaStanding": "Fidelidad de la imagen: reducida",
+  "AriaRecovered": "Fidelidad de la imagen: resolución completa",
+  "AriaIdle": "Fidelidad de la imagen",
+  "CauseDeviceLimit": "Reducida para ajustarse a este dispositivo",
+  "CauseMemoryBudget": "Reducida para ajustarse a la memoria disponible",
+  "CausePerformance": "Reducida temporalmente durante la interacción",
+  "CauseIncompleteLoad": "Todavía se está cargando más detalle",
+  "CauseMissingFrames": "Faltan algunas imágenes",
+  "CauseLossyDecode": "Decodificada con calidad reducida",
+  "CauseDisplayIssue": "La imagen no se muestra como indican sus metadatos",
+  "CauseUnknown": "Mostrada con fidelidad reducida",
+  "LoadCopyAdjacent": "Todavía se está cargando: algunos cortes muestran una copia del corte contiguo",
+  "LoadCopyDistance": "Todavía se está cargando: algunos cortes muestran una copia de un corte situado hasta {{distance}} cortes de distancia",
+  "LoadCopiedSlices": "Todavía se está cargando: algunos cortes muestran una copia del corte más cercano que ya llegó",
+  "ReducedSlices": "En cortes, por un factor de {{z}}",
+  "ReducedImage": "En tamaño de imagen, por un factor de {{size}}",
+  "ReducedColumnsRows": "En tamaño de imagen, por {{x}} × {{y}} (columnas × filas)"
+}

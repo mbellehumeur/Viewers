@@ -32,6 +32,10 @@ import Colormaps from './Colormaps.json';
 import PanelSUV from './PanelSUV.json';
 import ROIThresholdConfiguration from './ROIThresholdConfiguration.json';
 import USAnnotationPanel from './USAnnotationPanel.json';
+import AppearanceModal from './AppearanceModal.json';
+import DataTable from './DataTable.json';
+import EncapsulatedDocument from './EncapsulatedDocument.json';
+import FidelityIndicator from './FidelityIndicator.json';
 
 export default {
   es: {
@@ -69,5 +73,9 @@ export default {
     PanelSUV,
     ROIThresholdConfiguration,
     USAnnotationPanel,
+    AppearanceModal,
+    DataTable,
+    EncapsulatedDocument,
+    FidelityIndicator,
   },
 };

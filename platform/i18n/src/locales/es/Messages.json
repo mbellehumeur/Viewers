@@ -14,5 +14,6 @@
   "12": "El conjunto de visualización tiene información de posición inconsistente.",
   "13": "Conjunto de visualización no soportado.",
   "14": "El UID de clase SOP {{ sopClassUid }} no está soportado.",
-  "15": "Al conjunto de visualización le falta un UID de clase SOP. Por favor, verifique el archivo."
+  "15": "Al conjunto de visualización le falta un UID de clase SOP. Por favor, verifique el archivo.",
+  "16": "El informe no tiene contenido para mostrar."
 }
