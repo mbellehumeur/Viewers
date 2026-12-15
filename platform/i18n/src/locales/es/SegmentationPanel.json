@@ -44,6 +44,7 @@
   "Download & Export": "Descargar y exportar",
   "Download": "Descargar",
   "Export": "Exportar",
+  "Save": "Guardar",
   "CSV Report": "Informe CSV",
   "DICOM SEG": "DICOM SEG",
   "DICOM RTSS": "DICOM RTSS",
@@ -66,5 +67,8 @@
   "New segment name": "Nombre del nuevo segmento",
   "No segmentations available": "No hay segmentaciones disponibles",
   "Not available on the current viewport": "No disponible en la vista actual",
-  "Add segment to enable this tool": "Agregar segmento para habilitar esta herramienta"
+  "Add segment to enable this tool": "Agregar segmento para habilitar esta herramienta",
+  "Segment Bidirectional": "Segmento bidireccional",
+  "Draw a segment before using bidirectional measurement": "Dibuje un segmento antes de usar la medida bidireccional",
+  "No description": "Sin descripción"
 }

@@ -1,9 +1,13 @@
 {
+  "Copy to Clipboard": "Copiar la imagen",
   "File name": "Nombre del archivo",
   "Image size": "Tamaño de imagen",
   "Image size in pixels": "Tamaño de imagen en píxeles",
   "Include annotations": "Incluir anotaciones",
   "Include warning message": "Incluir mensaje de advertencia",
   "Width": "Ancho",
-  "Height": "Alto"
+  "Height": "Alto",
+  "Save Image": "Guardar la imagen",
+  "Image copied to clipboard": "Imagen copiada al portapapeles",
+  "Failed to copy image to clipboard": "No se pudo copiar la imagen al portapapeles"
 }
